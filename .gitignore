@@ -1,0 +1,24 @@
+# ------------------------
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# ------------------------
+# Chroma vector store
+chroma_store/
+
+# ------------------------
+# System / OS
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

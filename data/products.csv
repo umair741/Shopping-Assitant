@@ -1,0 +1,16 @@
+name,description,price,category,image_filename
+Blue Denim Jacket,Classic blue denim jacket for men with a modern slim fit,19.99,Jacket,denim1.jpg
+Cotton Light Jacket,Soft cotton jacket suitable for everyday wear,18.0,Jacket,cotton1.jpg
+Black Leather Jacket,Faux leather jacket with zipper pockets and biker style,45.0,Jacket,leather1.jpg
+Winter Puffer Jacket,Insulated puffer jacket for cold weather,55.0,Jacket,puffer1.jpg
+Casual White Sneakers,Comfortable and lightweight sneakers for daily use,25.0,Shoes,sneakers1.jpg
+Running Shoes,High-grip breathable running shoes for men and women,30.0,Shoes,running1.jpg
+Formal Leather Shoes,Elegant brown leather shoes perfect for office wear,50.0,Shoes,formal1.jpg
+Blue Slim Jeans,Slim fit jeans made of stretchable denim fabric,22.0,Pants,jeans1.jpg
+Chino Pants,Comfortable beige chinos with a soft cotton finish,20.0,Pants,chinos1.jpg
+Cargo Trousers,Multiple-pocket cargo trousers for outdoor activities,27.0,Pants,cargo1.jpg
+Basic White T-Shirt,Classic white round-neck t-shirt made of 100% cotton,10.0,Shirt,tshirt1.jpg
+Graphic Printed Tee,Trendy graphic tee with minimalist print design,12.0,Shirt,tee1.jpg
+Formal Dress Shirt,Light blue full-sleeve formal shirt,28.0,Shirt,dressshirt1.jpg
+Hoodie Sweatshirt,Cozy pullover hoodie with adjustable drawstrings,24.0,Shirt,hoodie1.jpg
+Sports Watch,Digital waterproof sports watch with LED display,35.0,Accessories,watch1.jpg
